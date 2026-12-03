@@ -56,14 +56,14 @@ The links below point to the most recent syllabus or program information for eac
 | [IPD] | 49741 | &nbsp; &nbsp; &nbsp;| [Capstone - Integrated Product Development]({{ site.url }}{{ site.baseurl }}/syllabus/syllabus-49741.pdf)  |
 | [EMS] | 24371 | &nbsp; &nbsp; &nbsp;| [Electro Mechanical Systems]({{ site.url }}{{ site.baseurl }}/syllabus/syllabus-24371.pdf) |
 
-<details markdown="1">
-<summary><strong>Complete teaching history</strong></summary>
-
-<br>
+<details markdown="block">
+<summary markdown="span">**Complete teaching history**</summary>
 
 | Course &nbsp; &nbsp; &nbsp; &nbsp;| Units &nbsp; &nbsp; &nbsp; &nbsp;| Class &nbsp; &nbsp; &nbsp; &nbsp;| Offered &nbsp; &nbsp; &nbsp;| Num of Students &nbsp; &nbsp; &nbsp;|
 |:--------			|:-------|:-------|---------:|-----------:|
-| NM               |10	| Jr    | Spring 26		| 141	|
+| NM                |10	| Jr    | Fall 26		| 55	|
+| AIML-Online       |12	| Gr    | Fall 26		| 22	|
+| NM                |10	| Jr    | Spring 26		| 141	|
 | AIML-Online       |12	| Gr    | Fall 25		| 28	| 
 | AIML              |12	| Gr    | Spring 25		| 46	| 
 | AIML-Online       |12	| Gr    | Spring 25		| 7	| 
